@@ -1,0 +1,29 @@
+# Project Rules - Google Apps Script + Vue 3 Accounting Application
+
+## Project Type
+This is a Google Apps Script project with a Vue 3 frontend.
+
+## Component Architecture
+- **Frontend**: Follow Atomic Design principles (atoms → molecules → organisms → pages)
+- **Backend**: All server-side logic must be placed in the `src/services/` folder
+
+## Build & Deployment
+- **DO NOT** edit files in `appscript/` directory - this is the build output
+- All source code changes must be made in the `src/` directory
+
+## After Completing Any Task
+1. **Update version**: Increment the version number in `src/App.vue` (format: 1.0.XX)
+2. **Update documentation**: Modify `ARCHITECTURE.md` if the task affected:
+   - Component structure
+   - Data flow
+   - Service layer
+   - State management
+   - Any architectural patterns
+
+## Debugging & Logging
+- **DO NOT** use `console.log()` - it doesn't work in Apps Script environment
+- **USE** `Logger.log()` instead for all backend debugging
+
+## Documentation
+- Do not create new markdown files unless explicitly requested by the user
+- Keep existing documentation files (ARCHITECTURE.md, README.md, etc.) up to date
